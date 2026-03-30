@@ -8,6 +8,7 @@ import java.util.Objects;
  * Represents a financial transaction in the money tracker application.
  * This includes expenses, income, and budget adjustments.
  */
+//asdfyuljhujhswetyeur
 public class Transaction {
     
     public enum TransactionType {
